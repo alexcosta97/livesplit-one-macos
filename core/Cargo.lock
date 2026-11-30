@@ -418,7 +418,7 @@ checksum = "b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981"
 [[package]]
 name = "livesplit-core"
 version = "0.13.0"
-source = "git+https://github.com/LiveSplit/livesplit-core?rev=428d1ea3281cab6a339e860a7068aa3cacb9d7ed#428d1ea3281cab6a339e860a7068aa3cacb9d7ed"
+source = "git+https://github.com/LiveSplit/livesplit-core?rev=79c90d3884cfd9cf515258bdfb2373aa52d5e688#79c90d3884cfd9cf515258bdfb2373aa52d5e688"
 dependencies = [
  "base64-simd",
  "bytemuck",
@@ -449,7 +449,7 @@ dependencies = [
 [[package]]
 name = "livesplit-core-capi"
 version = "0.11.0"
-source = "git+https://github.com/LiveSplit/livesplit-core?rev=428d1ea3281cab6a339e860a7068aa3cacb9d7ed#428d1ea3281cab6a339e860a7068aa3cacb9d7ed"
+source = "git+https://github.com/LiveSplit/livesplit-core?rev=79c90d3884cfd9cf515258bdfb2373aa52d5e688#79c90d3884cfd9cf515258bdfb2373aa52d5e688"
 dependencies = [
  "livesplit-core",
  "serde_json",
@@ -460,7 +460,7 @@ dependencies = [
 [[package]]
 name = "livesplit-hotkey"
 version = "0.8.1"
-source = "git+https://github.com/LiveSplit/livesplit-core?rev=428d1ea3281cab6a339e860a7068aa3cacb9d7ed#428d1ea3281cab6a339e860a7068aa3cacb9d7ed"
+source = "git+https://github.com/LiveSplit/livesplit-core?rev=79c90d3884cfd9cf515258bdfb2373aa52d5e688#79c90d3884cfd9cf515258bdfb2373aa52d5e688"
 dependencies = [
  "bitflags",
  "crossbeam-channel",
@@ -476,7 +476,7 @@ dependencies = [
 [[package]]
 name = "livesplit-title-abbreviations"
 version = "0.3.0"
-source = "git+https://github.com/LiveSplit/livesplit-core?rev=428d1ea3281cab6a339e860a7068aa3cacb9d7ed#428d1ea3281cab6a339e860a7068aa3cacb9d7ed"
+source = "git+https://github.com/LiveSplit/livesplit-core?rev=79c90d3884cfd9cf515258bdfb2373aa52d5e688#79c90d3884cfd9cf515258bdfb2373aa52d5e688"
 
 [[package]]
 name = "log"
